@@ -35,7 +35,7 @@
 	let showBulletin = true;
 	let showGradeGraphs = true;
 	let showForecastDetails = false;
-	let bulletinSessionShort = 'N25';
+	let bulletinSessionShort = 'M26';
 
 	const languages = data.info.lang;
 	const classical = data.info.classical;
