@@ -4,8 +4,10 @@ import may2025 from '$lib/assets/BulletinM25.json';
 import november2023 from '$lib/assets/BulletinN23.json';
 import november2024 from '$lib/assets/BulletinN24.json';
 import november2025 from '$lib/assets/BulletinN25.json';
+import may2026 from '$lib/assets/BulletinM26.json';
 
 const subjectNames = new Set([
+	...Object.keys(may2026),
 	...Object.keys(november2025),
 	...Object.keys(may2025),
 	...Object.keys(november2024),
@@ -19,6 +21,7 @@ const bulletin = Object.fromEntries(
 		name,
 		{
 			grades: [
+				...(may2026[name]?.grades ?? []),
 				...(november2025[name]?.grades ?? []),
 				...(may2025[name]?.grades ?? []),
 				...(november2024[name]?.grades ?? []),
